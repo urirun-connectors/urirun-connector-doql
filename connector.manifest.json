@@ -1,0 +1,26 @@
+{
+  "id": "doql",
+  "name": "DOQL Runtime",
+  "status": "available",
+  "category": "Runtime",
+  "summary": "Parse DOQL site topology through the canonical DOQL runtime.",
+  "description": "Read-only connector that invokes the canonical doql topology command without a shell, enforces an allowed filesystem scope, and returns a versioned topology document.",
+  "uriSchemes": ["doql"],
+  "routes": ["doql://runtime/site-topology/query/parse"],
+  "useCases": [
+    "Parse a versioned site topology for a Subactor publication workflow.",
+    "Keep Node services independent from the Python DOQL parser implementation.",
+    "Reject topology files outside explicitly allowed project roots."
+  ],
+  "examples": [
+    {
+      "title": "Parse project site topology",
+      "uri": "doql://runtime/site-topology/query/parse",
+      "payload": {"file": "config/site-topology.doql.less", "main_domain": "example.com"}
+    }
+  ],
+  "requires": ["node>=20", "doql>=1.0.43"],
+  "readOnly": true,
+  "secretsFree": true,
+  "language": "javascript"
+}
