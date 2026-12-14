@@ -1,0 +1,3 @@
+# wellmanifest.registry/toon@1 projection=DOQL_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[1]{id,uri,source_kind,effects}:
+  doql://runtime/site-topology/query/parse,doql://runtime/site-topology/query/parse,connector,read
