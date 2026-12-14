@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:40cef04283a7844bc110265e40e41c277f97447077a181b2bb2efcdfa1981e66",
+      "effects": [
+        "read"
+      ],
+      "id": "doql://runtime/site-topology/query/parse",
+      "scheme": "doql",
+      "source_id": "DOQL_ROUTES",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "doql://runtime/site-topology/query/parse"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "DOQL_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "connector.registry.policy",
+  "spec_sha256": "sha256:a9a1b700905c6fdd84fe26f6d20c78511ee582438ec313f4147f507b14429b29",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
